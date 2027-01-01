@@ -15,8 +15,6 @@
 
 ## 🚀 About Me
 
-- 🎓 Computer Science Engineering Student.
-- 💻 Aspiring Software Engineer.
 - 🌱 Continuously learning new technologies and improving my development skills.
 - 🧠 Interested in programming, software development and problem-solving.
 - 🔭 Building practical projects to strengthen my technical knowledge.
