@@ -3,7 +3,7 @@
 
 # 👋 Hi, I'm Nitin!
 
-### 💻 Aspiring Software Engineer | Computer Science Engineering Student
+### 💻 Aspiring Software Engineer | Computer Science And Engineering Student
 
 <p>
   Passionate about programming, problem-solving and building innovative software solutions.
@@ -30,7 +30,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,c,html,css,js,react,nodejs,express,mongodb,mysql,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,c,java,python,nodejs,express,mongodb,mysql,git,github,vscode" />
 </p>
 
 ---
@@ -44,7 +44,6 @@ An AI-powered full-stack video conferencing platform that enables seamless multi
 **Key Features:**
 - 🎙️ Real-time speech recognition.
 - 🌍 Multilingual speech translation.
-- 🔊 Text-to-speech conversion.
 - 💬 Live captions during meetings.
 - 🌐 Supports English, Hindi, and Telugu.
 - 🤖 Google Gemini AI integration.
@@ -53,22 +52,6 @@ An AI-powered full-stack video conferencing platform that enables seamless multi
 **Technologies Used:**
 
 `React` `Node.js` `Express.js` `MongoDB` `WebRTC` `Socket.IO` `Google Gemini AI`
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=nitin8106&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitin8106&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nitin8106&theme=tokyonight&hide_border=true" width="70%" />
-
-</div>
 
 ---
 
@@ -86,7 +69,7 @@ An AI-powered full-stack video conferencing platform that enables seamless multi
 
 <div align="center">
 
-### 💡 Keep Learning | Keep Building | Keep Growing 🚀
+### 💡 Keep Learning | Keep Building | Keep Exploring 🚀
 
 **Thanks for visiting my GitHub profile!**
 
