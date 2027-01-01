@@ -9,8 +9,6 @@
   Passionate about programming, problem-solving and building innovative software solutions.
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=nitin8106&color=blueviolet&style=flat-square" alt="Profile Views"/>
-
 </div>
 
 ---
